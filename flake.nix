@@ -92,7 +92,6 @@
             ripgrep-all # grep
             sd # sed
             xcp # cp
-            xh # curl/wget
           ];
         };
       }

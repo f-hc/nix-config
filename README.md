@@ -71,6 +71,5 @@ nix profile upgrade nix-config
 - [starship](https://github.com/starship/starship)
 - [tokei](https://github.com/XAMPPRocky/tokei)
 - [xcp](https://github.com/tarka/xcp)
-- [xh](https://github.com/ducaale/xh)
 - [yq](https://github.com/mikefarah/yq)
 - [zoxide](https://github.com/ajeetdsouza/zoxide)
