@@ -74,6 +74,7 @@
 
             # Nix
             attic-client
+            nix-diff
             nix-direnv
             nix-output-monitor
             nix-tree

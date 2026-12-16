@@ -53,6 +53,7 @@ nix profile upgrade nix-config
 - [lazyjj](https://github.com/Cretezy/lazyjj)
 - [lsd](https://github.com/lsd-rs/lsd)
 - [lychee](https://github.com/lycheeverse/lychee)
+- [nix-diff](https://github.com/Gabriella439/nix-diff)
 - [nix-direnv](https://github.com/nix-community/nix-direnv)
 - [nix-output-monitor](https://github.com/maralorn/nix-output-monitor)
 - [nix-tree](https://github.com/utdemir/nix-tree)
