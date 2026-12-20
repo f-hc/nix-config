@@ -60,7 +60,6 @@ nix profile upgrade nix-config
 - [nix-your-shell](https://github.com/MercuryTechnologies/nix-your-shell)
 - [nixd](https://github.com/MercuryTechnologies/nix-your-shell)
 - [nixfmt](https://github.com/NixOS/nixfmt)
-- [opencode](https://github.com/anomalyco/opencode)
 - [pqc-scanner](https://github.com/rauleteee/pqc-scanner)
 - [pqcscan](https://github.com/anvilsecure/pqcutils)
 - [pwgen](https://github.com/tytso/pwgen)

@@ -50,7 +50,6 @@
 
             # AI
             codex
-            opencode
             skills
 
             # Cryptography & secrets
