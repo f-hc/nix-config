@@ -6,7 +6,6 @@
 
   outputs =
     {
-      self,
       nixpkgs,
       ...
     }:
@@ -73,6 +72,7 @@
 
             # Nix
             attic-client
+            deadnix
             nix-diff
             nix-direnv
             nix-output-monitor
@@ -80,6 +80,7 @@
             nix-your-shell
             nixd
             nixfmt
+            statix
 
             # Replace std tools
             bat # cat
