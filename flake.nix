@@ -48,7 +48,6 @@
             zoxide
 
             # AI
-            codex
             skills
 
             # Cryptography & secrets

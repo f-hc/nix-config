@@ -33,7 +33,6 @@ nix profile upgrade nix-config
 - [b3sum](https://github.com/BLAKE3-team/BLAKE3)
 - [bat](https://github.com/sharkdp/bat)
 - [bottom](https://github.com/ClementTsang/bottom)
-- [codex](https://github.com/openai/codex)
 - [deadnix](https://github.com/astro/deadnix)
 - [delta](https://github.com/dandavison/delta)
 - [direnv](https://github.com/direnv/direnv)
